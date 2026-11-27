@@ -1,84 +1,51 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+    <title>Registration Form</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
     <div class="container">
-          <form id="myForm">
+
+        <h2>Registration Form</h2>
+
+        <form id="myForm">
+
             <div class="input-group">
+
                 <label for="username">Username</label>
+                <input type="text" id="username"
+                placeholder="Enter username" autocomplete="off">
 
-                <input
-                type="text"
-                id="username"
-                placeholder="Enter username"
-                autocomplete="off">
-
-
-                <label for="Password">Password</label>
-
-                <input
-                type="text"
-                id="Password"
-                placeholder="Enter Password"
-                autocomplete="off">
+                <label for="password">Password</label>
+                <input type="password" id="password"
+                placeholder="Enter Password">
 
                 <label for="contact">Contact</label>
+                <input type="text" id="contact"
+                placeholder="Enter Number" autocomplete="off">
 
-                <input
-                type="text"
-                id="Contact"
-                placeholder="Enter Number"
-                autocomplete="off">
-
-                <label for="Email">Email</label>
-
-                <input
-                    type="text"
-                    id="Email"
-                    placeholder="Enter Email id"
-                    autocomplete="off">
+                <label for="email">Email</label>
+                <input type="text" id="email"
+                placeholder="Enter Email ID" autocomplete="off">
 
                 <div id="message" class="message">
                     Only letters and digits allowed. No spaces.
                 </div>
+
             </div>
+
             <button type="submit">Submit</button>
+
             <div id="result"></div>
+
         </form>
+
     </div>
-   <script>
-
-const form = document.getElementById("myForm");
-
-form.addEventListener("submit", function(e) {
-
-    e.preventDefault();
-
-    // Input values
-    let username = document.getElementById("username").value.trim();
-    let password = document.getElementById("password").value;
-    let contact = document.getElementById("contact").value.trim();
-    let email = document.getElementById("email").value.trim();
-
-    let result = document.getElementById("result");
-
-    // Regular Expressions
-    let usernameRegex = /^[A-Za-z0-9]+$/;
-
-    let passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}$/;
-
-    let contactRegex = /^03[0-9]{9}$/;
-
-    let emailRegex = / ^[\w.-]+\.[A-Za-z]{2,}/;
-    
-   </script>
 
 </body>
 </html>
